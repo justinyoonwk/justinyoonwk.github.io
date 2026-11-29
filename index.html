@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donggyu Yoon</title>
+<meta name="description" content="Donggyu Yoon, M.S. student at KAIST. LLM agents, multi-agent systems, and post-training with verifiable rewards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet and exact, a researcher's page, not a pitch
+   IDEA: the first page of a well-set paper: title block, abstract, then references
+   PICTURE: none; the text and the dates in the margin carry the page
+   COLOUR and TYPE: white ground, near-black ink, one deep blue for links; Source Serif 4 for the name and headings, Source Sans 3 for text
+   LAYOUT: one 720px column, dates hang in a left gutter, stacking under 600px */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#121416);
+  --ink:light-dark(#1b1c1e,#e6e4e0);
+  --soft:light-dark(#5f6368,#a3a6aa);
+  --line:light-dark(#e4e4e2,#2a2d31);
+  --link:light-dark(#1f4e79,#9cc0e6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(40px,8vw,88px) max(5vw,20px) 64px}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,var(--link) 40%,transparent)}
+a:hover{text-decoration-color:var(--link)}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:2px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(34px,6vw,44px);line-height:1.05;margin:0}
+h1 .ko{font-family:"Noto Serif KR","Source Serif 4",serif;font-weight:400;font-size:.55em;color:var(--soft);margin-left:.35em;white-space:nowrap}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 132px;gap:28px;align-items:start}
+.photo{width:132px;height:176px;object-fit:cover;border-radius:4px;display:block;background:var(--line)}
+.role{margin:14px 0 0;color:var(--soft)}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;margin:18px 0 0;padding:0;list-style:none}
+.bio p{margin:0 0 14px}
+.bio{margin-top:34px}
+h2{font-size:22px;margin:52px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 20px;padding:7px 0}
+.when{color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-top:2px}
+.what p{margin:0}
+.pub{padding:12px 0}
+.t{font-weight:600}
+.auth,.venue{color:var(--soft);font-size:16px}
+.me{color:var(--ink);font-weight:600}
+.venue em{font-style:italic}
+.award{color:var(--ink)}
+.tags{margin-top:4px;font-size:15px}
+.tags a+a{margin-left:12px}
+.note{color:var(--soft);font-size:15px;margin:6px 0 0}
+footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+@media(max-width:600px){
+  body{font-size:16px}
+  .row{grid-template-columns:minmax(0,1fr);gap:0}
+  .when{font-size:14px}
+  .top{grid-template-columns:minmax(0,1fr) 96px;gap:18px}
+  .photo{width:96px;height:128px}
+}
+@media print{a{color:inherit}main{padding-top:0}}
+</style>
+</head>
+<body>
+<main>
+
+<header class="top">
+ <div>
+  <h1>Donggyu Yoon<span class="ko">윤동규</span></h1>
+  <p class="role">M.S. student, School of Computing, KAIST<br>Big Data Intelligence Lab, advised by <span style="white-space:nowrap">Prof. Joyce Jiyoung Whang</span></p>
+  <ul class="links">
+    <li><a href="mailto:justinyoonwk@kaist.ac.kr">justinyoonwk@kaist.ac.kr</a></li>
+    <li><a href="Donggyu_Yoon_CV.pdf">CV</a></li>
+    <li><a href="https://scholar.google.com/citations?user=m7_omAcAAAAJ">Google Scholar</a></li>
+    <li><a href="https://github.com/justinyoonwk">GitHub</a></li>
+  </ul>
+ </div>
+ <img class="photo" src="profile.jpg" alt="Photo of Donggyu Yoon" width="132" height="176">
+</header>
+
+<section class="bio">
+  <p>I build LLM agent systems that search for solutions, check their results against execution, and learn from those checks. My research is on multi-agent systems, from how agents reason together to how a multi-agent system can itself be made cheaper and more accurate, and on post-training agents with verifiable rewards. I have also worked on knowledge graphs, graph neural networks, and conversational recommender systems.</p>
+  <p>Outside the lab, I co-founded <a href="https://dev.toolus.ai">Toolus</a>, where we build agents that guide learners step by step on their own screens, along with the compiler and emulator tooling that lets those agents see what a program actually did.</p>
+  <p>I graduate in February 2027 and am looking for a position as Technical Research Personnel (전문연구요원) starting in March 2027.</p>
+</section>
+
+<h2>News</h2>
+<div class="row"><div class="when">Nov 2026</div><div class="what"><p>SearCl received the Best Paper Honorable Mention Award at the EARL Workshop, CIKM 2026, Rome.</p></div></div>
+<div class="row"><div class="when">Nov 2026</div><div class="what"><p>Gave an oral talk on MiroGraph at the KEIR Workshop, CIKM 2026.</p></div></div>
+<div class="row"><div class="when">Nov 2026</div><div class="what"><p>Toolus was selected for KAIST OverEdge AI Scale-up 25.</p></div></div>
+<div class="row"><div class="when">Oct 2026</div><div class="what"><p>Preprints of MiroGraph and SearCl are on arXiv.</p></div></div>
+
+<h2>Publications</h2>
+<div class="row pub"><div class="when">2026</div><div class="what">
+  <p class="t">Bridging Concepts: Multi-Agent Reasoning over Scientific Concept Graphs for High-Impact Research Prediction</p>
+  <p class="auth"><span class="me">Donggyu Yoon</span>&dagger;, Minsung Hwang&dagger;, Juneha Baek, Donghyuk Shin, Joyce Jiyoung Whang</p>
+  <p class="venue"><em>Workshop on Knowledge-Enhanced Information Retrieval (KEIR) at CIKM 2026.</em> Oral.</p>
+  <p class="tags"><a href="https://arxiv.org/abs/2610.25281">arXiv</a><a href="https://github.com/bdi-lab/MiroGraph">Code</a></p>
+</div></div>
+<div class="row pub"><div class="when">2026</div><div class="what">
+  <p class="t">Dialogue Generation for Conversational Recommendation Using User Search Interactions and Knowledge Graphs</p>
+  <p class="auth">Minsung Hwang, <span class="me">Donggyu Yoon</span>, Kwanghee Jang, Gowoon Hwang, Joyce Jiyoung Whang</p>
+  <p class="venue"><em>Workshop on Evaluating and Applying Recommender Systems with Large Language Models (EARL) at CIKM 2026.</em> Oral. <span class="award">Best Paper Honorable Mention Award.</span></p>
+  <p class="tags"><a href="https://arxiv.org/abs/2610.25182">arXiv</a></p>
+</div></div>
+<p class="note">&dagger; Equal contribution.</p>
+
+<h2>Projects</h2>
+<div class="row pub"><div class="when">2026</div><div class="what">
+  <p class="t">TCRL: RL post-training of an LLM agent for tensor contraction planning</p>
+  <p>Trained Qwen2.5-0.5B with SFT and RL from verifiable rewards to choose the order in which a tensor network is contracted. GRPO, written from scratch, could not beat the greedy heuristic it was distilled from; the bottleneck turned out to be exploration, not the update rule. Approximate policy iteration with branching search did beat it, reaching an average cost of 1.15&times; optimal against 1.58&times; for greedy, and held up on larger networks and an unseen topology.</p>
+  <p class="tags"><a href="https://github.com/justinyoonwk/tcrl">GitHub</a></p>
+</div></div>
+<div class="row pub"><div class="when">2026</div><div class="what">
+  <p class="t">Execution-recording C/C++ IDE</p>
+  <p>Records a C/C++ program's run on a Clang/LLVM fork and QEMU and shows the value of every subexpression. An LLM tutor explains the run, but every number on screen comes from the recording, never from the model.</p>
+  <p class="tags"><a href="https://vdbg-ide.toolus.workers.dev/">Live demo</a></p>
+</div></div>
+<div class="row pub"><div class="when">2026</div><div class="what">
+  <p class="t">Toolus guidance agent</p>
+  <p>Guides a learner through a task on their own screen. A separate verifier agent closes each step only on what it observes, and steps seen before replay as rules, so the LLM is called only for new situations.</p>
+  <p class="tags"><a href="https://www.youtube.com/watch?v=j7IhbN1EAlI">Demo video</a><a href="https://dev.toolus.ai">dev.toolus.ai</a></p>
+</div></div>
+
+<h2>Patents</h2>
+<div class="row"><div class="when">2026.11</div><div class="what"><p>Method and system for novel scientific concept discovery and impact forecasting using multi-agent reasoning. J. J. Whang, <span class="me">D. Yoon</span>, M. Hwang. Korean provisional application filed; <span style="white-space:nowrap">non-provisional</span> in progress.</p></div></div>
+<div class="row"><div class="when">2026.08</div><div class="what"><p>Method and system for generating conversational datasets from user behavior data for conversational recommendation models. J. J. Whang, <span class="me">D. Yoon</span>, M. Hwang. Joint application by KAIST and LG Electronics. Korean provisional application filed; <span style="white-space:nowrap">non-provisional</span> in progress.</p></div></div>
+
+<h2>Experience</h2>
+<div class="row"><div class="when">2025 &ndash; now</div><div class="what"><p>Graduate researcher, Big Data Intelligence Lab, KAIST. Undergraduate research intern from Nov 2024.</p></div></div>
+<div class="row"><div class="when">2026 &ndash; now</div><div class="what"><p>Co-founder, Toolus.</p></div></div>
+<div class="row"><div class="when">2024</div><div class="what"><p>Undergraduate researcher on learning-based multi-view stereo, advised by Prof. Sungho Jo, KAIST.</p></div></div>
+
+<h2>Teaching</h2>
+<div class="row"><div class="when">2026 Fall</div><div class="what"><p>TA, Introduction to Large Language Models (AIC.30300), KAIST. Led the Colab lab sessions.</p></div></div>
+<div class="row"><div class="when">2025, 2026</div><div class="what"><p>TA, Machine Learning (CS.30706), KAIST. Fall 2025 and Fall 2026.</p></div></div>
+<div class="row"><div class="when">2026 Spring</div><div class="what"><p>TA, Graph Machine Learning and Mining (CS.40701), KAIST.</p></div></div>
+<div class="row"><div class="when">2024</div><div class="what"><p>Organizing staff and TA, KAIST Madcamp (Immersion Camp).</p></div></div>
+
+<h2>Honors</h2>
+<div class="row"><div class="when">2026</div><div class="what"><p>Best Paper Honorable Mention Award, EARL Workshop at CIKM 2026.</p></div></div>
+<div class="row"><div class="when">2025</div><div class="what"><p>Special Prize, NYPC 10th Anniversary University League <em>CODE BATTLE/</em>, Nexon.</p></div></div>
+<div class="row"><div class="when">2019</div><div class="what"><p>Honorable Mention, Samsung Humantech Paper Award, Computer Science Division.</p></div></div>
+<div class="row"><div class="when">2018</div><div class="what"><p>Silver Prize, Korea Olympiad in Informatics, National Round, High School Division.</p></div></div>
+
+<footer>Last updated November 2026.</footer>
+</main>
+</body>
+</html>
